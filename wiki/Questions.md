@@ -23,7 +23,9 @@ No. It is free and stays free.
 
 ### Can it affect my account?
 
-ED-UP leaves your account, ships, cargo, credits, ARX/paid assets, and missions alone. The patch itself stays off the network. The optional launcher asks GitHub about updates and, if you turn direct launch on, signs in to Frontier the way the game's own launcher does. It leaves anti-cheat untouched, and it runs under its own name. Frontier has not endorsed it. Frontier's rules are Frontier's. [What it changes](What-it-changes.md) is the concrete list.
+It could, because Frontier decides that. ED-UP changes Elite's code in memory while the game runs, and Frontier has not endorsed it. Frontier's [licence agreement](https://www.frontier.co.uk/legal/elite-dangerous/eula) restricts mods. Its [Code of Conduct](https://www.frontier.co.uk/legal/frontier-code-of-conduct) lists altering game code or memory under cheating, and the penalties there go up to closing your account. You use ED-UP at your own risk. If you would rather not take it, [uninstall ED-UP](Updates-and-uninstall.md#uninstall).
+
+ED-UP itself does not edit your account, ships, cargo, credits, ARX/paid assets, or missions. The patch stays off the network. The optional launcher asks GitHub about updates and, if you turn direct launch on, signs in to Frontier the way the game's own launcher does; Frontier has not approved that sign-in. ED-UP leaves anti-cheat untouched, and it runs under its own name. [What it changes](What-it-changes.md) is the concrete list.
 
 ### Does it work with Horizons?
 
