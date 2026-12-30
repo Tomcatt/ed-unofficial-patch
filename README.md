@@ -10,9 +10,7 @@ F8 menu, and what to do when something looks wrong. This page is the short
 introduction. The guide matches release 0.22.2, made for Odyssey build 334925.
 Each release's notes name the build that release matches.
 
-ED-UP is free and stays free. If it improves your game, [tips are
-welcome](https://ko-fi.com/seancharacterecho), and they are never required.
-Bugs go on [an
+ED-UP is free and stays free. Bugs go on [an
 issue](https://github.com/characterecho-sean/ed-unofficial-patch/issues/new/choose)
 with the log attached. [Ask for help](wiki/Ask-for-help.md) says how to collect
 it. Setup questions fit the [Discord](https://discord.gg/AWJ6djKKzr).

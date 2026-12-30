@@ -19,7 +19,7 @@ Common questions, setup answers, and confirmed fixes for ED-UP (formerly EDVR). 
 
 ### Does it cost anything?
 
-No. It stays free. A tip at [Ko-fi](https://ko-fi.com/seancharacterecho) is welcome and is never required.
+No. It is free and stays free.
 
 ### Can it affect my account?
 

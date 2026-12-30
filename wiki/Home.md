@@ -36,6 +36,6 @@ Close Elite before you install. The launcher lists every change and waits for a 
 
 After Frontier updates the game, Elite still starts. A fix that no longer matches that update turns itself off, and the log names it. Walking around in stereo needs the build named in the release notes.
 
-ED-UP leaves your Frontier account, ships, cargo, and credits alone. Frontier has not endorsed it. A tip is welcome at [Ko-fi](https://ko-fi.com/seancharacterecho) and is never required.
+ED-UP leaves your Frontier account, ships, cargo, and credits alone. Frontier has not endorsed it.
 
 A problem with a log attached goes on [an issue](https://github.com/characterecho-sean/ed-unofficial-patch/issues/new/choose). Setup questions fit the [Discord](https://discord.gg/AWJ6djKKzr).
